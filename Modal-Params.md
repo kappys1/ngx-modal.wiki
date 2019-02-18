@@ -6,7 +6,7 @@ In Params, you can add all params that you need for init your component, but for
 ## Example:
 ```
 const params = { class: ['fade'], enableBackdropDismiss: true}
-this.modalService.create(SampleModalComponent, {}).then((modal: NgxModal) => {
+this.modalService.create(SampleModalComponent, params).then((modal: NgxModal) => {
   modal.open();
   modal.onDestroy.subscribe(val => { window.alert('Modal Destroyed'); });
 });
